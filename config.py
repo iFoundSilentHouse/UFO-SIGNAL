@@ -2,7 +2,6 @@ import os
 
 class Config:
     MODEL_PT = "yolo11s-pose.pt"
-    MODEL_ENGINE = "yolo11s-pose.engine"
     CAM_WIDTH, CAM_HEIGHT = 640, 480
     WIN_WIDTH, WIN_HEIGHT = 1920, 1080
     CONFIDENCE = 0.6

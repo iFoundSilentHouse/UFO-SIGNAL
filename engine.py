@@ -6,8 +6,7 @@ from config import Config
 
 class PoseEngine:
     def __init__(self):
-        model_path = Config.MODEL_ENGINE if os.path.exists(Config.MODEL_ENGINE) else Config.MODEL_PT
-        self.model = YOLO(model_path)
+        self.model = YOLO(Config.MODEL_PT)
 
     def classify(self, kpts):
         if kpts is None or len(kpts) < 17: return "UNKNOWN"
@@ -16,19 +15,19 @@ class PoseEngine:
                 return kpts[idx][0], kpts[idx][1]
 
             # Верхняя часть тела
-            lw_x, lw_y = get_xy(9);
+            lw_x, lw_y = get_xy(9)
             rw_x, rw_y = get_xy(10)
-            ls_x, ls_y = get_xy(5);
+            ls_x, ls_y = get_xy(5)
             rs_x, rs_y = get_xy(6)
-            le_x, le_y = get_xy(7);
+            le_x, le_y = get_xy(7)
             re_x, re_y = get_xy(8)
 
             # Нижняя часть тела
-            lh_x, lh_y = get_xy(11);
+            lh_x, lh_y = get_xy(11)
             rh_x, rh_y = get_xy(12)
-            lk_x, lk_y = get_xy(13);
+            lk_x, lk_y = get_xy(13)
             rk_x, rk_y = get_xy(14)
-            la_x, la_y = get_xy(15);
+            la_x, la_y = get_xy(15)
             ra_x, ra_y = get_xy(16)
 
             shoulder_width = max(1, abs(rs_x - ls_x))

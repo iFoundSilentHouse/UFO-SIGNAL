@@ -1,7 +1,6 @@
 import pygame
 import cv2
 import threading
-import os
 from config import Config
 from game_logic import GameEngine
 from ui import UIRenderer
@@ -182,7 +181,7 @@ class Application:
             cur_pose, is_correct, kpts = "UNKNOWN", False, None
 
             if self.game.state == "PLAYING":
-                results = self.pose_eng.model(frame, imgsz=640, device=0, verbose=False, conf=Config.CONFIDENCE)
+                results = self.pose_eng.model(frame, imgsz=640, verbose=False, conf=Config.CONFIDENCE)
                 kpts = results[0].keypoints.data.cpu().numpy()[0] if results and len(
                     results[0].keypoints.data) > 0 else None
                 cur_pose = self.pose_eng.classify(kpts)
