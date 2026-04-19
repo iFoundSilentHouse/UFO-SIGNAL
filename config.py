@@ -79,15 +79,15 @@ class Config:
     POSES = ["T_POSE", "HANDS_UP", "ONE_HAND_UP", "ONE_HAND_SIDE", "STAR", "SUMO", "TREE", "ONE_LEG_UP"]
 
     POSE_NAMES_RU = {
-        "T_POSE": "Руки в стороны",
-        "HANDS_UP": "Руки вверх",
-        "ONE_HAND_UP": "Одна рука вверх",
-        "ONE_HAND_SIDE": "Одна рука в сторону",
-        "STAR": "Звезда",
-        "SUMO": "Сумо",
-        "TREE": "Поза дерева",
-        "ONE_LEG_UP": "Одна нога вверх",
-        "UNKNOWN": "---"
+        "T_POSE": "Arms To Sides",
+        "HANDS_UP": "Hands Up",
+        "ONE_HAND_UP": "One Hand Up",
+        "ONE_HAND_SIDE": "One Hand Side",
+        "STAR": "Star Pose",
+        "SUMO": "Sumo Pose",
+        "TREE": "Tree Pose",
+        "ONE_LEG_UP": "Raise one leg",
+        "UNKNOWN": "Strike a pose!"
     }
 
     AUTHORS = [

@@ -208,13 +208,13 @@ class UIRenderer:
         level_num = game.current_level_index + 1
         dur = game.current_level_data["duration"]
 
-        text_lvl = self.font_large.render(f"УРОВЕНЬ {level_num}", True, (255, 215, 0))
+        text_lvl = self.font_large.render(f"LEVEL: {level_num}", True, (255, 215, 0))
         self.screen.blit(text_lvl, text_lvl.get_rect(center=(Config.WIN_WIDTH // 2, Config.WIN_HEIGHT // 2 - 80)))
 
-        self._draw_text(f"Длительность: {dur} сек", (200, 200, 200),
+        self._draw_text(f"Duration: {dur} sec", (200, 200, 200),
                         center=(Config.WIN_WIDTH // 2, Config.WIN_HEIGHT // 2 + 20))
 
-        self._draw_text("Приготовьтесь!", (0, 255, 0),
+        self._draw_text("Get ready!", (0, 255, 0),
                         center=(Config.WIN_WIDTH // 2, Config.WIN_HEIGHT // 2 + 100))
 
     def draw_end_screen(self, state):
@@ -224,7 +224,7 @@ class UIRenderer:
         elif state == "LOSE" and self.lose_img:
             self.screen.blit(self.lose_img, (0, 0))
         else:
-            msg = "ПОБЕДА!" if state == "WIN" else "ИГРА ОКОНЧЕНА"
+            msg = "VICTORY!" if state == "WIN" else "GAME OVER!"
             self._draw_text(msg, (255, 255, 255),
                             center=(Config.WIN_WIDTH // 2, Config.WIN_HEIGHT // 2), is_large=True)
 
@@ -294,12 +294,12 @@ class UIRenderer:
 
         bottom_y = Config.WIN_HEIGHT - self.panel_margin
 
-        self._draw_text("R / SPACE — рестарт", (180, 180, 180), is_small=True,
+        self._draw_text("R / SPACE — restart", (180, 180, 180), is_small=True,
                         bottomright=(Config.WIN_WIDTH - self.panel_margin, bottom_y))
 
         # Используем is_tiny=True для текущей позы (шрифт 36)
         pose_name = Config.POSE_NAMES_RU.get(cur_pose, "---")
-        self._draw_text(f"Текущая: {pose_name}", (0, 255, 0), is_tiny=True,
+        self._draw_text(f"Current: {pose_name}", (0, 255, 0), is_tiny=True,
                         bottomright=(Config.WIN_WIDTH - self.panel_margin, bottom_y - 60))
 
         # Динамический рендер жизней на основе конфигурации уровня
@@ -312,10 +312,10 @@ class UIRenderer:
             color = (0, 255, 0) if i < game.lives else (100, 100, 100)
             pygame.draw.rect(self.screen, color, (start_x + i * (rect_w + gap), bottom_y - 140, rect_w, rect_h))
 
-        self._draw_text(f"Осталось: {game.time_left} сек", (255, 255, 255),
+        self._draw_text(f"Remaining: {game.time_left} sec", (255, 255, 255),
                         bottomright=(Config.WIN_WIDTH - self.panel_margin, bottom_y - 190))
 
-        self._draw_text(f"Счёт: {game.score}", (255, 255, 255),
+        self._draw_text(f"Points: {game.score}", (255, 255, 255),
                         bottomright=(Config.WIN_WIDTH - self.panel_margin, bottom_y - 260))
 
     def _draw_text(self, text, color, center=None, bottomright=None, is_tiny=False, is_small=False, is_large=False):

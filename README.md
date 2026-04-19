@@ -1,45 +1,45 @@
 # UFO SIGNAL
-## Игра-победитель ludum dare Омск 59 (весны 2026) в рубриках "Геймплей" и "Выбор зрителей"
-Это интерактивная игра на базе Python и нейронных сетей, где вам предстоит танцевать вместе с инопланетным гостем, используя свою веб-камеру.
+## Winner game of Ludum Dare Omsk 59 (spring 2026) in categories "Gameplay" and "Audience Choice"
+This is an interactive game based on Python and neural networks, where you will dance together with an alien guest using your webcam.
 
-## 🕹 Геймплей
+## 🕹 Gameplay
 
-Ваша задача — повторять танцевальные позы за инопланетянином, который находится в **правом верхнем углу** экрана.
-* **Подсказки:** В нижней части экрана будут появляться текстовые подсказки на русском языке, помогающие понять, какую позу нужно принять.
-* **Жизни:** В нижнем правом углу интерфейса расположены прямоугольники — это ваш запас здоровья. Если вы несколько раз подряд не успеете вовремя и правильно показать позу, жизни закончатся, и игра будет окончена.
+Your task — repeat the dance poses after the alien who is in the **upper right corner** of the screen.
+* **Hints:** In the lower part of the screen, text hints in Russian will appear helping to understand which pose to take.
+* **Lives:** In the lower right corner of the interface are located rectangles — this is your health reserve. If several times in a row you do not manage to show the pose in time and correctly, lives will end and the game will be over.
 
-## 📊 Уровни сложности
+## 📊 Difficulty levels
 
-После нажатия кнопки **"Новая игра"** вам будет предложено выбрать один из трех режимов:
-1.  **Простой:** 2 фазы (идеально для разминки).
-2.  **Нормальный:** 3 фазы.
-3.  **Сложный:** 3 фазы с повышенными требованиями. Данный режим заблокирован изначально и **открывается только после успешного прохождения** нормального уровня.
+After pressing the button **"New game"** you will be offered to choose one of three modes:
+1.  **Easy:** 2 phases (perfect for warm-up).
+2.  **Normal:** 3 phases.
+3.  **Hard:** 3 phases with increased requirements. This mode is locked initially and **unlocks only after successfully completing** the normal level.
 
-## 🛠 Установка и запуск
+## 🛠 Installation and launch
 
-### 1. Системные зависимости (для Linux)
-Для корректной работы OpenCV и графического движка на Linux (Ubuntu/Debian) выполните команду:
+### 1. System dependencies (for Linux)
+For correct work of OpenCV and graphics engine on Linux (Ubuntu/Debian) execute the command:
 ```bash
 sudo apt update
 sudo apt install libgl1-mesa-glx libglib2.0-0
 ```
 
-### 2. Установка Python-пакетов
-Рекомендуется использовать виртуальное окружение. Установите все необходимые зависимости из файла `requirements.txt`:
+### 2. Installation of Python packages
+It is recommended to use a virtual environment. Install all necessary dependencies from the file `requirements.txt`:
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Запуск
+### 3. Launch
 ```bash
 python main.py
 ```
 
-## ⚠️ Важные примечания
+## ⚠️ Important notes
 
-1.  **Музыка:** Мы не являемся правообладателями используемых в игре музыкальных композиций. Весь аудиоконтент принадлежит его законным владельцам и используется исключительно в демонстрационных целях в рамках конкурса.
-2.  **Оборудование:** Для игры требуется исправная веб-камера и достаточное освещение в комнате для корректного распознавания поз нейросетью.
+1.  **Music:** We are not the copyright holders of the musical compositions used in the game. All audio content belongs to its legal owners and is used exclusively for demonstration purposes within the framework of the competition.
+2.  **Equipment:** For playing, a working webcam and sufficient lighting in the room are required for correct recognition of poses by the neural network.
 
 ---
-*Разработано специально для Ludum Dare Omsk 59.*
+*Developed for Ludum Dare Omsk 59.*
 ```
